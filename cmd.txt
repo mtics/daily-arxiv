@@ -1,0 +1,5 @@
+conda activate arxiv
+python main.py -t True -k "federated" "recommendation" "multimodal" "multi-modal"
+ "agent"
+python main.py -t True -k "federated" "recommendation" "multimodal" "multi-modal" "agent"
+
